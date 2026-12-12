@@ -1,0 +1,12 @@
+{
+  "horario": "2026-12-12T19:45:00-03:00",
+  "tipo": "reel",
+  "titulo": "Porto Alegre no alerta laranja amanhã",
+  "aviso_inmet": {"numero": 28869, "nivel": "laranja (Perigo)", "validade": "13/12 00h01–23h59", "conferido": "12/12 11h04"},
+  "destinos_business_suite": ["Instagram @radarnomapa", "Página Facebook Radar no Mapa"],
+  "destinos_buffer": ["TikTok radar.no.mapa", "YouTube Radar no Mapa (Short)"],
+  "rotulo_ia": true,
+  "localizacao": false,
+  "teste_migracao": true,
+  "cancelado": false
+}
