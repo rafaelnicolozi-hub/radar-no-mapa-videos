@@ -1,0 +1,13 @@
+{
+  "horario": "2026-12-13T08:30:00-03:00",
+  "tipo": "reel",
+  "titulo": "O laranja desceu: Porto Alegre no alerta hoje",
+  "aviso_inmet": {"numero": 28869, "nivel": "laranja (Perigo)", "validade": "13/12 00h01–23h59", "conferido": "13/12 07h35 e 07h41"},
+  "chuva_medida": "CEMADEN, 24h até ~7h de 13/12: Quaraí (RS) 75,6 mm; Curitiba 0,2 mm (conferido pelo Rafael)",
+  "destinos_business_suite": ["Instagram @radarnomapa", "Página Facebook Radar no Mapa"],
+  "destinos_buffer": ["TikTok radar.no.mapa", "YouTube Radar no Mapa (Short)"],
+  "rotulo_ia": true,
+  "localizacao": false,
+  "teste_migracao": true,
+  "cancelado": false
+}
