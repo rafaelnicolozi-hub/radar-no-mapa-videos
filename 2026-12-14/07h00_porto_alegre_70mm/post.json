@@ -1,0 +1,11 @@
+{
+  "horario": "2026-12-14T07:00:00-03:00",
+  "tipo": "reel",
+  "titulo": "Porto Alegre: 70 mm em 12 h · vermelho no oeste do RS",
+  "aviso_inmet": {"vermelho": "28883 (até 14/12 09h, 145 cidades RS)", "laranja": "28880 (14/12 00h–12h, 838 cidades)", "conferido": "14/12 05h41"},
+  "chuva_medida": "CEMADEN até ~5h30 de 14/12: Porto Alegre 69,8 mm/12h; Alegrete 125 mm/24h; Porto Vera Cruz 225,8 mm/24h",
+  "rotulo_ia": true,
+  "localizacao": false,
+  "aguardando_aprovacao": true,
+  "cancelado": false
+}
