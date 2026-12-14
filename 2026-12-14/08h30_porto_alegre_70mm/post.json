@@ -1,0 +1,13 @@
+{
+  "horario": "2026-12-14T08:30:00-03:00",
+  "tipo": "reel",
+  "titulo": "Porto Alegre: 70 mm em 12 h · laranja até 12h",
+  "aviso_inmet": {"laranja": "28880 (14/12 00h–12h, 838 cidades)", "vermelho": "28883 (noite de 13/12; já fora da lista às 07h51)", "conferido": "14/12 07h51"},
+  "chuva_medida": "CEMADEN até ~5h30 de 14/12: Porto Alegre 69,8 mm/12h; Alegrete 125 mm/24h; Porto Vera Cruz 225,8 mm/24h",
+  "destinos_business_suite": ["Instagram @radarnomapa", "Página Facebook Radar no Mapa"],
+  "destinos_buffer": ["TikTok radar.no.mapa"],
+  "youtube": "pelo YouTube Studio (rótulo de IA pelo Buffer não confirmado)",
+  "rotulo_ia": true,
+  "localizacao": false,
+  "cancelado": false
+}
