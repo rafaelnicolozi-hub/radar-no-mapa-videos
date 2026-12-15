@@ -1,0 +1,20 @@
+{
+ "horario": "2026-12-15T09:00:00-03:00",
+ "aviso_inmet": 28890,
+ "nivel": "Perigo (laranja)",
+ "validade": "15/12 00h00-23h59",
+ "conferido": "15/12 08h03 e 08h21",
+ "titulo": "Paraná e Santa Catarina no laranja hoje",
+ "rotulo_ia": true,
+ "localizacao": false,
+ "destinos_business_suite": [
+  "Instagram @radarnomapa (reel)",
+  "Página Radar no Mapa (reel)"
+ ],
+ "destinos_buffer": [
+  "TikTok radar.no.mapa",
+  "YouTube Radar no Mapa"
+ ],
+ "status": "aprovado pelo Rafael 15/12 08h21",
+ "youtube": "Buffer; conferir no YouTube Studio se Conteúdo alterado = Sim"
+}
