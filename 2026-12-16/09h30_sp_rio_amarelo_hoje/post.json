@@ -1,1 +1,20 @@
-{"horario": "2026-12-16T09:30:00-03:00", "aviso_inmet": 28896, "nivel": "Perigo Potencial (amarelo)", "validade": "16/12 00h00-23h59", "conferido": "16/12 08h46", "titulo": "SP e Rio com risco de temporal hoje", "rotulo_ia": true, "localizacao": false, "destinos_business_suite": ["Instagram @radarnomapa (reel)", "Página Radar no Mapa (reel)"], "destinos_buffer": ["TikTok radar.no.mapa"], "youtube": "YouTube Studio, Conteúdo alterado = Sim", "status": "aprovado pelo Rafael para 09h30"}
+{
+ "horario": "2026-12-16T09:30:00-03:00",
+ "aviso_inmet": 28896,
+ "nivel": "Perigo Potencial (amarelo)",
+ "validade": "16/12 00h00-23h59",
+ "conferido": "16/12 08h46",
+ "titulo": "SP e Rio com risco de temporal hoje",
+ "rotulo_ia": true,
+ "localizacao": false,
+ "destinos_business_suite": [
+  "Instagram @radarnomapa (reel)",
+  "Página Radar no Mapa (reel)"
+ ],
+ "destinos_buffer": [
+  "TikTok radar.no.mapa"
+ ],
+ "youtube": "YouTube Studio, Conteúdo alterado = Sim",
+ "status": "CANCELADO 09h20 para IG/Página: INMET reemitiu (28902 amarelo sem Curitiba; laranja 28903 com o Rio). TikTok já saiu às 09h32.",
+ "cancelado": true
+}
